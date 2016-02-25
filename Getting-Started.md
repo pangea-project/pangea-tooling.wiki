@@ -1,0 +1,16 @@
+# Requirements
+
+- Ruby 2.1+ (Ideally not a distribution version)
+
+# Setup
+
+```
+git clone https://github.com/blue-systems/pangea-tooling.git
+cd pangea-tooling
+gem install bundler
+bundle install
+```
+
+# Config
+
+To interact with Jenkins you need to [set up a jenkins config](Jenkins-Config).
