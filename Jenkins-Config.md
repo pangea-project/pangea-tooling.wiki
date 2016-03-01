@@ -12,3 +12,7 @@
 }
 ```
 - Run random jenkins scripts
+
+# OpenID Authentication (Kubuntu CI)
+
+The OpenID authentication plugin has a bug where it will not actually recognize you as admin when going through the API. Supposedly because of limitations in the OpenID team extension support. The only known way to fix this is to manually make your user an admin through a role strategy (/role-strategy/manage-roles) or similar authentication tech.
