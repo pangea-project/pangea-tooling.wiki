@@ -12,6 +12,10 @@ gem install bundler
 bundle install
 ```
 
+# Submodules
+
+Do note that the repo uses submodules for config data!
+
 # Config
 
 To interact with Jenkins you need to [set up a jenkins config](Jenkins-Config).
