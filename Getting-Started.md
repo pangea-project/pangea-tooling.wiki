@@ -7,6 +7,7 @@
 ```
 git clone https://github.com/blue-systems/pangea-tooling.git
 cd pangea-tooling
+./git_submodule_setup.sh
 gem install bundler
 bundle install
 ```
