@@ -16,7 +16,7 @@
 
 # Phabricator Authentication (Neon)
 
-Phabricator authentication is based on OAuth tokens. API usage can not do OAuth and as such has no knowledge of which groups a user belongs to so Admin rights are not available. To get admin access via API you need to manually assign yourself to the admin role (you can only do that if you are in the relevant group on phabricator obviously): http://build.neon.kde.org.uk/role-strategy/assign-roles
+Phabricator authentication is based on OAuth tokens. API usage can not do OAuth and as such has no knowledge of which groups a user belongs to so Admin rights are not available. To get admin access via API you need to manually assign yourself to the admin role (you can only do that if you are in the relevant group on phabricator obviously): https://build.neon.kde.org/role-strategy/assign-roles
 
 # OpenID Authentication (Kubuntu CI)
 
