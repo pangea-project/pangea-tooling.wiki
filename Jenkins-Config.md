@@ -9,6 +9,7 @@
     "password": "API_TOKEN",
     "server_ip": "FQDN_OR_IP",
     "server_port": "HOST_PORT"
+    "ssl": true|false
 }
 ```
 - Run random jenkins scripts
